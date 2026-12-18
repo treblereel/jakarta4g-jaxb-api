@@ -15,6 +15,7 @@ import static java.lang.annotation.ElementType.METHOD;
 import static java.lang.annotation.ElementType.PACKAGE;
 import static java.lang.annotation.RetentionPolicy.RUNTIME;
 
+import java.lang.annotation.Repeatable;
 import java.lang.annotation.Retention;
 import java.lang.annotation.Target;
 
@@ -68,6 +69,7 @@ import java.lang.annotation.Target;
  *
  * @since 1.6, JAXB 2.0
  */
+@Repeatable(XmlSchemaTypes.class)
 @Retention(RUNTIME)
 @Target({FIELD, METHOD, PACKAGE})
 public @interface XmlSchemaType {

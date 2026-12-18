@@ -26,6 +26,7 @@ import jakarta.xml.bind.annotation.XmlElementRefs;
 import jakarta.xml.bind.annotation.XmlSchema;
 import jakarta.xml.bind.annotation.XmlSchemaType;
 import jakarta.xml.bind.annotation.XmlSchemaTypes;
+import java.lang.annotation.Repeatable;
 import java.lang.annotation.Retention;
 import java.lang.annotation.Target;
 
@@ -76,6 +77,7 @@ import java.lang.annotation.Target;
  * @since 1.6, JAXB 2.0
  * @see XmlAdapter
  */
+@Repeatable(XmlJavaTypeAdapters.class)
 @Retention(RUNTIME)
 @Target({PACKAGE, FIELD, METHOD, TYPE, PARAMETER})
 public @interface XmlJavaTypeAdapter {

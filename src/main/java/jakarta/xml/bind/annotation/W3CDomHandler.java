@@ -11,4 +11,8 @@
 package jakarta.xml.bind.annotation;
 
 /** Mock for the purpose of J2CL compilation */
-public class W3CDomHandler implements DomHandler {}
+/**
+ * {@link DomHandler} implementation for W3C DOM ({@code org.w3c.dom} package). The default handler
+ * of {@link XmlAnyElement}.
+ */
+public class W3CDomHandler implements DomHandler<Object, Object> {}

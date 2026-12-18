@@ -16,6 +16,7 @@ import static java.lang.annotation.ElementType.PARAMETER;
 import static java.lang.annotation.RetentionPolicy.RUNTIME;
 
 import jakarta.xml.bind.annotation.adapters.XmlJavaTypeAdapter;
+import java.lang.annotation.Repeatable;
 import java.lang.annotation.Retention;
 import java.lang.annotation.Target;
 
@@ -109,6 +110,7 @@ import java.lang.annotation.Target;
  * @author Sekhar Vajjhala, Sun Microsystems, Inc.
  * @since 1.6, JAXB 2.0
  */
+@Repeatable(XmlElements.class)
 @Retention(RUNTIME)
 @Target({FIELD, METHOD, PARAMETER})
 public @interface XmlElement {

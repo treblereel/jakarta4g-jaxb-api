@@ -250,5 +250,5 @@ public @interface XmlAnyElement {
    * Specifies the {@link DomHandler} which is responsible for actually converting XML from/to a
    * DOM-like data structure.
    */
-  Class<? extends DomHandler> value() default W3CDomHandler.class;
+  Class<? extends DomHandler<?, ?>> value() default W3CDomHandler.class;
 }

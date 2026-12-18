@@ -11,4 +11,14 @@
 package jakarta.xml.bind.annotation;
 
 /** Mock for the purpose of J2CL compilation */
-public interface DomHandler {}
+/**
+ * Converts an element (and its descendants) from/to DOM (or similar) representation.
+ *
+ * <p>Implementations of this interface are used in conjunction with {@link XmlAnyElement}. The
+ * conversion methods of the Jakarta XML Binding API depend on {@code javax.xml.transform}, which is
+ * not available in GWT and J2CL, so this type only keeps the type parameters.
+ *
+ * @param <ElementT> the element type of the DOM tree
+ * @param <ResultT> the result type the unmarshaller produces
+ */
+public interface DomHandler<ElementT, ResultT> {}

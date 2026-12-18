@@ -8,7 +8,7 @@
 
     <artifactId>jaxb</artifactId>
     <packaging>jar</packaging>
-    <version>0.7</version>
+    <version>0.8</version>
 
     <name>GWT/J2CL compatible Jakarta JAXB annotations</name>
     <description>GWT/J2CL compatible JAXB Inject annotations</description>
@@ -57,7 +57,7 @@
         <maven.fmt.plugin>2.9</maven.fmt.plugin>
         <maven.license.plugin>3.0</maven.license.plugin>
         <maven.deploy.plugin>2.8.2</maven.deploy.plugin>
-        <maven.gpg.plugin>1.6</maven.gpg.plugin>
+        <maven.gpg.plugin>3.2.8</maven.gpg.plugin>
         <maven.javadoc.plugin>3.2.0</maven.javadoc.plugin>
         <maven.release.plugin>2.5.3</maven.release.plugin>
         <maven.scm.provider.gitexe>1.9.5</maven.scm.provider.gitexe>
@@ -132,7 +132,7 @@
                         <version>0.9.0</version>
                         <extensions>true</extensions>
                         <configuration>
-                            <publishingServerId>sonatype</publishingServerId>
+                            <publishingServerId>central</publishingServerId>
                         </configuration>
                     </plugin>
                 </plugins>
